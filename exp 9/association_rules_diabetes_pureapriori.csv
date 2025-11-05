@@ -1,0 +1,331 @@
+antecedents,consequents,support,confidence,lift,support_count,antecedent_readable,consequent_readable
+"frozenset({'BMI_bin=Low', 'Glucose_bin=Low'})",frozenset({'Outcome=0'}),0.13932291666666666,0.9816513761467889,1.5078165137614679,107,"BMI_bin=Low, Glucose_bin=Low",Outcome=0
+"frozenset({'BMI_bin=Low', 'Age_bin=Low'})",frozenset({'Outcome=0'}),0.14192708333333334,0.9732142857142857,1.4948571428571429,109,"Age_bin=Low, BMI_bin=Low",Outcome=0
+"frozenset({'Glucose_bin=Low', 'Age_bin=Low'})",frozenset({'Outcome=0'}),0.1484375,0.9661016949152542,1.4839322033898306,114,"Age_bin=Low, Glucose_bin=Low",Outcome=0
+"frozenset({'Age_bin=Low', 'SkinThickness_bin=Med'})",frozenset({'Outcome=0'}),0.14583333333333334,0.9411764705882354,1.4456470588235297,112,"Age_bin=Low, SkinThickness_bin=Med",Outcome=0
+"frozenset({'Glucose_bin=Low', 'SkinThickness_bin=Med'})",frozenset({'Outcome=0'}),0.12890625,0.9339622641509433,1.434566037735849,99,"Glucose_bin=Low, SkinThickness_bin=Med",Outcome=0
+"frozenset({'Insulin_bin=Med', 'Glucose_bin=Low'})",frozenset({'Outcome=0'}),0.16276041666666666,0.9259259259259258,1.422222222222222,125,"Glucose_bin=Low, Insulin_bin=Med",Outcome=0
+"frozenset({'Glucose_bin=Low', 'BloodPressure_bin=Low'})",frozenset({'Outcome=0'}),0.13671875,0.9210526315789473,1.4147368421052633,105,"BloodPressure_bin=Low, Glucose_bin=Low",Outcome=0
+"frozenset({'Glucose_bin=Low', 'Pregnancies_bin=Low'})",frozenset({'Outcome=0'}),0.12109375,0.9207920792079208,1.4143366336633665,93,"Glucose_bin=Low, Pregnancies_bin=Low",Outcome=0
+"frozenset({'BloodPressure_bin=Low', 'BMI_bin=Low'})",frozenset({'Outcome=0'}),0.14713541666666666,0.904,1.3885440000000002,113,"BMI_bin=Low, BloodPressure_bin=Low",Outcome=0
+"frozenset({'BMI_bin=Low', 'SkinThickness_bin=Med'})",frozenset({'Outcome=0'}),0.13411458333333334,0.8956521739130435,1.3757217391304348,103,"BMI_bin=Low, SkinThickness_bin=Med",Outcome=0
+"frozenset({'Insulin_bin=Med', 'BMI_bin=Low'})",frozenset({'Outcome=0'}),0.12369791666666667,0.8878504672897197,1.3637383177570095,95,"BMI_bin=Low, Insulin_bin=Med",Outcome=0
+"frozenset({'Insulin_bin=Med', 'Age_bin=Low'})",frozenset({'Outcome=0'}),0.12109375,0.8857142857142857,1.3604571428571428,93,"Age_bin=Low, Insulin_bin=Med",Outcome=0
+frozenset({'Glucose_bin=Low'}),frozenset({'Outcome=0'}),0.2942708333333333,0.8828125,1.356,226,Glucose_bin=Low,Outcome=0
+"frozenset({'BMI_bin=Low', 'DiabetesPedigreeFunction_bin=Low'})",frozenset({'Outcome=0'}),0.12109375,0.869158878504673,1.3350280373831778,93,"BMI_bin=Low, DiabetesPedigreeFunction_bin=Low",Outcome=0
+"frozenset({'BloodPressure_bin=Low', 'Age_bin=Low'})",frozenset({'Outcome=0'}),0.15494791666666666,0.8686131386861313,1.334189781021898,119,"Age_bin=Low, BloodPressure_bin=Low",Outcome=0
+frozenset({'BMI_bin=Low'}),frozenset({'Outcome=0'}),0.2864583333333333,0.859375,1.32,220,BMI_bin=Low,Outcome=0
+"frozenset({'BMI_bin=Low', 'SkinThickness_bin=Low'})",frozenset({'Outcome=0'}),0.12890625,0.8461538461538461,1.2996923076923077,99,"BMI_bin=Low, SkinThickness_bin=Low",Outcome=0
+"frozenset({'Pregnancies_bin=Low', 'Age_bin=Low'})",frozenset({'Outcome=0'}),0.16145833333333334,0.8435374149659864,1.2956734693877552,124,"Age_bin=Low, Pregnancies_bin=Low",Outcome=0
+frozenset({'Age_bin=Low'}),frozenset({'Outcome=0'}),0.27734375,0.83203125,1.278,213,Age_bin=Low,Outcome=0
+frozenset({'Insulin_bin=Med'}),frozenset({'Outcome=0'}),0.2591145833333333,0.77734375,1.1940000000000002,199,Insulin_bin=Med,Outcome=0
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Outcome=0'}),0.2513020833333333,0.75390625,1.1580000000000001,193,SkinThickness_bin=Med,Outcome=0
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Outcome=0'}),0.24479166666666666,0.734375,1.1280000000000001,188,BloodPressure_bin=Low,Outcome=0
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'Outcome=0'}),0.2421875,0.7265625,1.116,186,DiabetesPedigreeFunction_bin=Low,Outcome=0
+frozenset({'Pregnancies_bin=Low'}),frozenset({'Outcome=0'}),0.2421875,0.7265625,1.116,186,Pregnancies_bin=Low,Outcome=0
+frozenset({'Pregnancies_bin=Med'}),frozenset({'Outcome=0'}),0.24088541666666666,0.72265625,1.11,185,Pregnancies_bin=Med,Outcome=0
+frozenset({'Glucose_bin=Med'}),frozenset({'Outcome=0'}),0.23307291666666666,0.69921875,1.074,179,Glucose_bin=Med,Outcome=0
+frozenset({'Pregnancies_bin=High'}),frozenset({'Age_bin=High'}),0.23177083333333334,0.6953125000000001,2.0859375000000004,178,Pregnancies_bin=High,Age_bin=High
+frozenset({'Age_bin=High'}),frozenset({'Pregnancies_bin=High'}),0.23177083333333334,0.6953125000000001,2.0859375000000004,178,Age_bin=High,Pregnancies_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'Outcome=0'}),0.22916666666666666,0.6875,1.056,176,DiabetesPedigreeFunction_bin=Med,Outcome=0
+"frozenset({'Outcome=0', 'Pregnancies_bin=Low'})",frozenset({'Age_bin=Low'}),0.16145833333333334,0.6666666666666667,2.0000000000000004,124,"Outcome=0, Pregnancies_bin=Low",Age_bin=Low
+frozenset({'BloodPressure_bin=Med'}),frozenset({'Outcome=0'}),0.21484375,0.64453125,0.9900000000000001,165,BloodPressure_bin=Med,Outcome=0
+frozenset({'SkinThickness_bin=Low'}),frozenset({'Outcome=0'}),0.21484375,0.64453125,0.9900000000000001,165,SkinThickness_bin=Low,Outcome=0
+"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",frozenset({'Age_bin=Low'}),0.15494791666666666,0.6329787234042553,1.898936170212766,119,"BloodPressure_bin=Low, Outcome=0",Age_bin=Low
+frozenset({'Glucose_bin=High'}),frozenset({'Outcome=1'}),0.20963541666666666,0.62890625,1.8022388059701493,161,Glucose_bin=High,Outcome=1
+frozenset({'Insulin_bin=Low'}),frozenset({'Outcome=0'}),0.20963541666666666,0.62890625,0.9660000000000001,161,Insulin_bin=Low,Outcome=0
+"frozenset({'Insulin_bin=Med', 'Outcome=0'})",frozenset({'Glucose_bin=Low'}),0.16276041666666666,0.628140703517588,1.884422110552764,125,"Insulin_bin=Med, Outcome=0",Glucose_bin=Low
+frozenset({'Age_bin=Med'}),frozenset({'Outcome=0'}),0.20833333333333334,0.6250000000000001,0.9600000000000002,160,Age_bin=Med,Outcome=0
+frozenset({'Insulin_bin=Low'}),frozenset({'SkinThickness_bin=Low'}),0.20442708333333334,0.6132812500000001,1.8398437500000004,157,Insulin_bin=Low,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'Insulin_bin=Low'}),0.20442708333333334,0.6132812500000001,1.8398437500000004,157,SkinThickness_bin=Low,Insulin_bin=Low
+frozenset({'SkinThickness_bin=High'}),frozenset({'BMI_bin=High'}),0.20182291666666666,0.60546875,1.81640625,155,SkinThickness_bin=High,BMI_bin=High
+frozenset({'BMI_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.20182291666666666,0.60546875,1.81640625,155,BMI_bin=High,SkinThickness_bin=High
+"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",frozenset({'BMI_bin=Low'}),0.14713541666666666,0.601063829787234,1.8031914893617023,113,"BloodPressure_bin=Low, Outcome=0",BMI_bin=Low
+frozenset({'Outcome=1'}),frozenset({'Glucose_bin=High'}),0.20963541666666666,0.6007462686567164,1.8022388059701493,161,Outcome=1,Glucose_bin=High
+"frozenset({'Outcome=0', 'SkinThickness_bin=Low'})",frozenset({'BMI_bin=Low'}),0.12890625,0.6,1.8,99,"Outcome=0, SkinThickness_bin=Low",BMI_bin=Low
+"frozenset({'Insulin_bin=Low', 'SkinThickness_bin=Low'})",frozenset({'Outcome=0'}),0.12239583333333333,0.5987261146496815,0.9196433121019109,94,"Insulin_bin=Low, SkinThickness_bin=Low",Outcome=0
+"frozenset({'Insulin_bin=Low', 'Outcome=0'})",frozenset({'SkinThickness_bin=Low'}),0.12239583333333333,0.5838509316770186,1.7515527950310559,94,"Insulin_bin=Low, Outcome=0",SkinThickness_bin=Low
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'Pregnancies_bin=Low'}),0.16145833333333334,0.5821596244131456,1.746478873239437,124,"Age_bin=Low, Outcome=0",Pregnancies_bin=Low
+"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",frozenset({'Age_bin=Low'}),0.14583333333333334,0.5803108808290156,1.7409326424870468,112,"Outcome=0, SkinThickness_bin=Med",Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'Pregnancies_bin=Low'}),0.19140625,0.57421875,1.72265625,147,Age_bin=Low,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'Age_bin=Low'}),0.19140625,0.57421875,1.72265625,147,Pregnancies_bin=Low,Age_bin=Low
+frozenset({'BloodPressure_bin=High'}),frozenset({'Outcome=0'}),0.19140625,0.57421875,0.882,147,BloodPressure_bin=High,Outcome=0
+frozenset({'BMI_bin=Med'}),frozenset({'Outcome=0'}),0.19010416666666666,0.5703125,0.876,146,BMI_bin=Med,Outcome=0
+"frozenset({'SkinThickness_bin=Low', 'Outcome=0'})",frozenset({'Insulin_bin=Low'}),0.12239583333333333,0.5696969696969697,1.7090909090909092,94,"Outcome=0, SkinThickness_bin=Low",Insulin_bin=Low
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'BloodPressure_bin=Low'}),0.15494791666666666,0.5586854460093896,1.676056338028169,119,"Age_bin=Low, Outcome=0",BloodPressure_bin=Low
+"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",frozenset({'Glucose_bin=Low'}),0.13671875,0.5585106382978724,1.6755319148936172,105,"BloodPressure_bin=Low, Outcome=0",Glucose_bin=Low
+frozenset({'SkinThickness_bin=High'}),frozenset({'Outcome=0'}),0.18489583333333334,0.5546875000000001,0.8520000000000002,142,SkinThickness_bin=High,Outcome=0
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'Insulin_bin=Med'}),0.16276041666666666,0.5530973451327433,1.6592920353982301,125,"Glucose_bin=Low, Outcome=0",Insulin_bin=Med
+frozenset({'Insulin_bin=High'}),frozenset({'Outcome=0'}),0.18229166666666666,0.546875,0.8400000000000001,140,Insulin_bin=High,Outcome=0
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'Outcome=0'}),0.1796875,0.5390625,0.8280000000000001,138,DiabetesPedigreeFunction_bin=High,Outcome=0
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'Glucose_bin=Low'}),0.1484375,0.5352112676056338,1.6056338028169013,114,"Age_bin=Low, Outcome=0",Glucose_bin=Low
+frozenset({'SkinThickness_bin=High'}),frozenset({'Insulin_bin=High'}),0.17838541666666666,0.53515625,1.60546875,137,SkinThickness_bin=High,Insulin_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.17838541666666666,0.53515625,1.60546875,137,Insulin_bin=High,SkinThickness_bin=High
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Age_bin=Low'}),0.17838541666666666,0.53515625,1.60546875,137,BloodPressure_bin=Low,Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'BloodPressure_bin=Low'}),0.17838541666666666,0.53515625,1.60546875,137,Age_bin=Low,BloodPressure_bin=Low
+"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",frozenset({'BMI_bin=Low'}),0.13411458333333334,0.5336787564766841,1.6010362694300522,103,"Outcome=0, SkinThickness_bin=Med",BMI_bin=Low
+frozenset({'Insulin_bin=Med'}),frozenset({'Glucose_bin=Low'}),0.17578125,0.52734375,1.58203125,135,Insulin_bin=Med,Glucose_bin=Low
+frozenset({'Glucose_bin=Low'}),frozenset({'Insulin_bin=Med'}),0.17578125,0.52734375,1.58203125,135,Glucose_bin=Low,Insulin_bin=Med
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'SkinThickness_bin=Med'}),0.14583333333333334,0.5258215962441315,1.5774647887323945,112,"Age_bin=Low, Outcome=0",SkinThickness_bin=Med
+frozenset({'BMI_bin=High'}),frozenset({'Outcome=0'}),0.17447916666666666,0.5234375,0.804,134,BMI_bin=High,Outcome=0
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'BloodPressure_bin=Low'}),0.14713541666666666,0.5136363636363637,1.540909090909091,113,"BMI_bin=Low, Outcome=0",BloodPressure_bin=Low
+"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",frozenset({'Glucose_bin=Low'}),0.12890625,0.5129533678756477,1.5388601036269431,99,"Outcome=0, SkinThickness_bin=Med",Glucose_bin=Low
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'BMI_bin=Low'}),0.14192708333333334,0.511737089201878,1.535211267605634,109,"Age_bin=Low, Outcome=0",BMI_bin=Low
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'Age_bin=Low'}),0.1484375,0.504424778761062,1.513274336283186,114,"Glucose_bin=Low, Outcome=0",Age_bin=Low
+frozenset({'Age_bin=High'}),frozenset({'Outcome=1'}),0.16796875,0.50390625,1.4440298507462688,129,Age_bin=High,Outcome=1
+frozenset({'Pregnancies_bin=High'}),frozenset({'Outcome=0'}),0.16796875,0.50390625,0.774,129,Pregnancies_bin=High,Outcome=0
+frozenset({'Age_bin=High'}),frozenset({'BloodPressure_bin=High'}),0.16666666666666666,0.5,1.5,128,Age_bin=High,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=High'}),frozenset({'Age_bin=High'}),0.16666666666666666,0.5,1.5,128,BloodPressure_bin=High,Age_bin=High
+"frozenset({'Outcome=0', 'Pregnancies_bin=Low'})",frozenset({'Glucose_bin=Low'}),0.12109375,0.5,1.5,93,"Outcome=0, Pregnancies_bin=Low",Glucose_bin=Low
+"frozenset({'Outcome=0', 'DiabetesPedigreeFunction_bin=Low'})",frozenset({'BMI_bin=Low'}),0.12109375,0.5,1.5,93,"DiabetesPedigreeFunction_bin=Low, Outcome=0",BMI_bin=Low
+frozenset({'Pregnancies_bin=High'}),frozenset({'Outcome=1'}),0.16536458333333334,0.49609375000000006,1.4216417910447763,127,Pregnancies_bin=High,Outcome=1
+frozenset({'Age_bin=High'}),frozenset({'Outcome=0'}),0.16536458333333334,0.49609375000000006,0.7620000000000001,127,Age_bin=High,Outcome=0
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'Age_bin=Low'}),0.14192708333333334,0.49545454545454554,1.4863636363636368,109,"BMI_bin=Low, Outcome=0",Age_bin=Low
+frozenset({'Glucose_bin=Low'}),"frozenset({'Insulin_bin=Med', 'Outcome=0'})",0.16276041666666666,0.48828125,1.8844221105527639,125,Glucose_bin=Low,"Insulin_bin=Med, Outcome=0"
+frozenset({'Insulin_bin=Med'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.16276041666666666,0.48828125,1.6592920353982301,125,Insulin_bin=Med,"Glucose_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Low'}),frozenset({'BMI_bin=Low'}),0.16276041666666666,0.48828125,1.46484375,125,BloodPressure_bin=Low,BMI_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'BloodPressure_bin=Low'}),0.16276041666666666,0.48828125,1.46484375,125,BMI_bin=Low,BloodPressure_bin=Low
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'Glucose_bin=Low'}),0.13932291666666666,0.4863636363636364,1.4590909090909092,107,"BMI_bin=Low, Outcome=0",Glucose_bin=Low
+frozenset({'Age_bin=Low'}),"frozenset({'Outcome=0', 'Pregnancies_bin=Low'})",0.16145833333333334,0.48437500000000006,2.0000000000000004,124,Age_bin=Low,"Outcome=0, Pregnancies_bin=Low"
+frozenset({'Pregnancies_bin=Low'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.16145833333333334,0.48437500000000006,1.7464788732394367,124,Pregnancies_bin=Low,"Age_bin=Low, Outcome=0"
+frozenset({'Age_bin=High'}),frozenset({'Glucose_bin=High'}),0.16145833333333334,0.48437500000000006,1.4531250000000002,124,Age_bin=High,Glucose_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'Age_bin=High'}),0.16145833333333334,0.48437500000000006,1.4531250000000002,124,Glucose_bin=High,Age_bin=High
+frozenset({'Outcome=1'}),frozenset({'Age_bin=High'}),0.16796875,0.48134328358208955,1.4440298507462688,129,Outcome=1,Age_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'Insulin_bin=High'}),0.16015625,0.48046875,1.44140625,123,Glucose_bin=High,Insulin_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'Glucose_bin=High'}),0.16015625,0.48046875,1.44140625,123,Insulin_bin=High,Glucose_bin=High
+"frozenset({'Insulin_bin=Med', 'Outcome=0'})",frozenset({'BMI_bin=Low'}),0.12369791666666667,0.4773869346733669,1.4321608040201008,95,"Insulin_bin=Med, Outcome=0",BMI_bin=Low
+frozenset({'BMI_bin=High'}),frozenset({'BloodPressure_bin=High'}),0.15885416666666666,0.4765625,1.4296875,122,BMI_bin=High,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=High'}),frozenset({'BMI_bin=High'}),0.15885416666666666,0.4765625,1.4296875,122,BloodPressure_bin=High,BMI_bin=High
+frozenset({'BMI_bin=High'}),frozenset({'Outcome=1'}),0.15885416666666666,0.4765625,1.3656716417910448,122,BMI_bin=High,Outcome=1
+frozenset({'Outcome=1'}),frozenset({'Pregnancies_bin=High'}),0.16536458333333334,0.4738805970149254,1.4216417910447763,127,Outcome=1,Pregnancies_bin=High
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'BMI_bin=Low'}),0.13932291666666666,0.47345132743362833,1.420353982300885,107,"Glucose_bin=Low, Outcome=0",BMI_bin=Low
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'SkinThickness_bin=Med'}),0.13411458333333334,0.46818181818181825,1.4045454545454548,103,"BMI_bin=Low, Outcome=0",SkinThickness_bin=Med
+"frozenset({'Insulin_bin=Med', 'Outcome=0'})",frozenset({'Age_bin=Low'}),0.12109375,0.46733668341708545,1.4020100502512565,93,"Insulin_bin=Med, Outcome=0",Age_bin=Low
+frozenset({'Age_bin=Low'}),"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",0.15494791666666666,0.46484375,1.898936170212766,119,Age_bin=Low,"BloodPressure_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Low'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.15494791666666666,0.46484375,1.676056338028169,119,BloodPressure_bin=Low,"Age_bin=Low, Outcome=0"
+frozenset({'Age_bin=Low'}),frozenset({'SkinThickness_bin=Med'}),0.15494791666666666,0.46484375,1.39453125,119,Age_bin=Low,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Age_bin=Low'}),0.15494791666666666,0.46484375,1.39453125,119,SkinThickness_bin=Med,Age_bin=Low
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'BloodPressure_bin=Low'}),0.13671875,0.4646017699115045,1.3938053097345136,105,"Glucose_bin=Low, Outcome=0",BloodPressure_bin=Low
+frozenset({'Glucose_bin=Low'}),frozenset({'Age_bin=Low'}),0.15364583333333334,0.46093750000000006,1.3828125000000002,118,Glucose_bin=Low,Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'Glucose_bin=Low'}),0.15364583333333334,0.46093750000000006,1.3828125000000002,118,Age_bin=Low,Glucose_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'Outcome=1'}),0.15364583333333334,0.46093750000000006,1.3208955223880599,118,DiabetesPedigreeFunction_bin=High,Outcome=1
+frozenset({'BMI_bin=Low'}),frozenset({'SkinThickness_bin=Low'}),0.15234375,0.45703125,1.37109375,117,BMI_bin=Low,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'BMI_bin=Low'}),0.15234375,0.45703125,1.37109375,117,SkinThickness_bin=Low,BMI_bin=Low
+frozenset({'Outcome=1'}),frozenset({'BMI_bin=High'}),0.15885416666666666,0.4552238805970149,1.3656716417910448,122,Outcome=1,BMI_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'Outcome=1'}),0.15104166666666666,0.453125,1.2985074626865671,116,Insulin_bin=High,Outcome=1
+frozenset({'Outcome=0'}),frozenset({'Glucose_bin=Low'}),0.2942708333333333,0.452,1.356,226,Outcome=0,Glucose_bin=Low
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'SkinThickness_bin=Low'}),0.12890625,0.45,1.35,99,"BMI_bin=Low, Outcome=0",SkinThickness_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'SkinThickness_bin=Med'}),0.14973958333333334,0.44921875000000006,1.3476562500000002,115,BMI_bin=Low,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'BMI_bin=Low'}),0.14973958333333334,0.44921875000000006,1.3476562500000002,115,SkinThickness_bin=Med,BMI_bin=Low
+frozenset({'Glucose_bin=Low'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.1484375,0.4453125,1.6056338028169015,114,Glucose_bin=Low,"Age_bin=Low, Outcome=0"
+frozenset({'Age_bin=Low'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.1484375,0.4453125,1.513274336283186,114,Age_bin=Low,"Glucose_bin=Low, Outcome=0"
+frozenset({'Glucose_bin=High'}),frozenset({'BloodPressure_bin=High'}),0.1484375,0.4453125,1.3359375,114,Glucose_bin=High,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=High'}),frozenset({'Glucose_bin=High'}),0.1484375,0.4453125,1.3359375,114,BloodPressure_bin=High,Glucose_bin=High
+frozenset({'Glucose_bin=Low'}),frozenset({'BloodPressure_bin=Low'}),0.1484375,0.4453125,1.3359375,114,Glucose_bin=Low,BloodPressure_bin=Low
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Glucose_bin=Low'}),0.1484375,0.4453125,1.3359375,114,BloodPressure_bin=Low,Glucose_bin=Low
+frozenset({'SkinThickness_bin=High'}),frozenset({'Outcome=1'}),0.1484375,0.4453125,1.2761194029850746,114,SkinThickness_bin=High,Outcome=1
+frozenset({'BMI_bin=Low'}),"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",0.14713541666666666,0.44140625,1.8031914893617023,113,BMI_bin=Low,"BloodPressure_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Low'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.14713541666666666,0.44140625,1.540909090909091,113,BloodPressure_bin=Low,"BMI_bin=Low, Outcome=0"
+frozenset({'BMI_bin=High'}),frozenset({'Insulin_bin=High'}),0.14713541666666666,0.44140625,1.32421875,113,BMI_bin=High,Insulin_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'BMI_bin=High'}),0.14713541666666666,0.44140625,1.32421875,113,Insulin_bin=High,BMI_bin=High
+frozenset({'Outcome=1'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.15364583333333334,0.4402985074626866,1.3208955223880599,118,Outcome=1,DiabetesPedigreeFunction_bin=High
+frozenset({'Outcome=0'}),frozenset({'BMI_bin=Low'}),0.2864583333333333,0.44,1.32,220,Outcome=0,BMI_bin=Low
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'SkinThickness_bin=Med'}),0.12890625,0.43805309734513276,1.3141592920353984,99,"Glucose_bin=Low, Outcome=0",SkinThickness_bin=Med
+frozenset({'Age_bin=Low'}),"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",0.14583333333333334,0.43750000000000006,1.740932642487047,112,Age_bin=Low,"Outcome=0, SkinThickness_bin=Med"
+frozenset({'SkinThickness_bin=Med'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.14583333333333334,0.43750000000000006,1.5774647887323945,112,SkinThickness_bin=Med,"Age_bin=Low, Outcome=0"
+frozenset({'Pregnancies_bin=High'}),frozenset({'BloodPressure_bin=High'}),0.14583333333333334,0.43750000000000006,1.3125000000000002,112,Pregnancies_bin=High,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=High'}),frozenset({'Pregnancies_bin=High'}),0.14583333333333334,0.43750000000000006,1.3125000000000002,112,BloodPressure_bin=High,Pregnancies_bin=High
+frozenset({'BMI_bin=Low'}),frozenset({'Age_bin=Low'}),0.14583333333333334,0.43750000000000006,1.3125000000000002,112,BMI_bin=Low,Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'BMI_bin=Low'}),0.14583333333333334,0.43750000000000006,1.3125000000000002,112,Age_bin=Low,BMI_bin=Low
+"frozenset({'Outcome=0', 'Age_bin=Low'})",frozenset({'Insulin_bin=Med'}),0.12109375,0.43661971830985913,1.3098591549295775,93,"Age_bin=Low, Outcome=0",Insulin_bin=Med
+frozenset({'Insulin_bin=High'}),frozenset({'SkinThickness_bin=Med'}),0.14453125,0.43359375,1.30078125,111,Insulin_bin=High,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Insulin_bin=High'}),0.14453125,0.43359375,1.30078125,111,SkinThickness_bin=Med,Insulin_bin=High
+frozenset({'Outcome=1'}),frozenset({'Insulin_bin=High'}),0.15104166666666666,0.43283582089552236,1.2985074626865671,116,Outcome=1,Insulin_bin=High
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'Insulin_bin=Med'}),0.12369791666666667,0.4318181818181819,1.2954545454545456,95,"BMI_bin=Low, Outcome=0",Insulin_bin=Med
+frozenset({'SkinThickness_bin=Low'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.14322916666666666,0.4296875,1.2890625,110,SkinThickness_bin=Low,DiabetesPedigreeFunction_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'SkinThickness_bin=Low'}),0.14322916666666666,0.4296875,1.2890625,110,DiabetesPedigreeFunction_bin=Low,SkinThickness_bin=Low
+frozenset({'BMI_bin=Med'}),frozenset({'Outcome=1'}),0.14322916666666666,0.4296875,1.2313432835820897,110,BMI_bin=Med,Outcome=1
+frozenset({'Outcome=0'}),frozenset({'Age_bin=Low'}),0.27734375,0.42600000000000005,1.2780000000000002,213,Outcome=0,Age_bin=Low
+frozenset({'BMI_bin=Low'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.14192708333333334,0.42578125000000006,1.535211267605634,109,BMI_bin=Low,"Age_bin=Low, Outcome=0"
+frozenset({'Age_bin=Low'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.14192708333333334,0.42578125000000006,1.4863636363636366,109,Age_bin=Low,"BMI_bin=Low, Outcome=0"
+frozenset({'Glucose_bin=Low'}),frozenset({'BMI_bin=Low'}),0.14192708333333334,0.42578125000000006,1.2773437500000002,109,Glucose_bin=Low,BMI_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'Glucose_bin=Low'}),0.14192708333333334,0.42578125000000006,1.2773437500000002,109,BMI_bin=Low,Glucose_bin=Low
+frozenset({'BloodPressure_bin=High'}),frozenset({'Outcome=1'}),0.14192708333333334,0.42578125000000006,1.2201492537313434,109,BloodPressure_bin=High,Outcome=1
+frozenset({'Outcome=1'}),frozenset({'SkinThickness_bin=High'}),0.1484375,0.4253731343283582,1.2761194029850746,114,Outcome=1,SkinThickness_bin=High
+"frozenset({'BMI_bin=Low', 'Outcome=0'})",frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.12109375,0.42272727272727273,1.2681818181818183,93,"BMI_bin=Low, Outcome=0",DiabetesPedigreeFunction_bin=Low
+frozenset({'Insulin_bin=High'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.140625,0.421875,1.265625,108,Insulin_bin=High,DiabetesPedigreeFunction_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'Insulin_bin=High'}),0.140625,0.421875,1.265625,108,DiabetesPedigreeFunction_bin=High,Insulin_bin=High
+frozenset({'Insulin_bin=Low'}),frozenset({'Age_bin=High'}),0.140625,0.421875,1.265625,108,Insulin_bin=Low,Age_bin=High
+frozenset({'Age_bin=High'}),frozenset({'Insulin_bin=Low'}),0.140625,0.421875,1.265625,108,Age_bin=High,Insulin_bin=Low
+frozenset({'SkinThickness_bin=High'}),frozenset({'BloodPressure_bin=High'}),0.140625,0.421875,1.265625,108,SkinThickness_bin=High,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.140625,0.421875,1.265625,108,BloodPressure_bin=High,SkinThickness_bin=High
+frozenset({'Glucose_bin=Low'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.13932291666666666,0.41796875,1.4590909090909092,107,Glucose_bin=Low,"BMI_bin=Low, Outcome=0"
+frozenset({'BMI_bin=Low'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.13932291666666666,0.41796875,1.420353982300885,107,BMI_bin=Low,"Glucose_bin=Low, Outcome=0"
+frozenset({'Insulin_bin=Med'}),frozenset({'BMI_bin=Low'}),0.13932291666666666,0.41796875,1.25390625,107,Insulin_bin=Med,BMI_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'Insulin_bin=Med'}),0.13932291666666666,0.41796875,1.25390625,107,BMI_bin=Low,Insulin_bin=Med
+frozenset({'Age_bin=Med'}),frozenset({'Pregnancies_bin=Med'}),0.13932291666666666,0.41796875,1.25390625,107,Age_bin=Med,Pregnancies_bin=Med
+frozenset({'Pregnancies_bin=Med'}),frozenset({'Age_bin=Med'}),0.13932291666666666,0.41796875,1.25390625,107,Pregnancies_bin=Med,Age_bin=Med
+frozenset({'Insulin_bin=Low'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.13932291666666666,0.41796875,1.25390625,107,Insulin_bin=Low,DiabetesPedigreeFunction_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'Insulin_bin=Low'}),0.13932291666666666,0.41796875,1.25390625,107,DiabetesPedigreeFunction_bin=Low,Insulin_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.13932291666666666,0.41796875,1.25390625,107,BMI_bin=Low,DiabetesPedigreeFunction_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'BMI_bin=Low'}),0.13932291666666666,0.41796875,1.25390625,107,DiabetesPedigreeFunction_bin=Low,BMI_bin=Low
+frozenset({'Pregnancies_bin=High'}),frozenset({'Glucose_bin=High'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,Pregnancies_bin=High,Glucose_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'Pregnancies_bin=High'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,Glucose_bin=High,Pregnancies_bin=High
+frozenset({'Age_bin=High'}),frozenset({'SkinThickness_bin=Low'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,Age_bin=High,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'Age_bin=High'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,SkinThickness_bin=Low,Age_bin=High
+frozenset({'Glucose_bin=Low'}),frozenset({'SkinThickness_bin=Med'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,Glucose_bin=Low,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Glucose_bin=Low'}),0.13802083333333334,0.41406250000000006,1.2421875000000002,106,SkinThickness_bin=Med,Glucose_bin=Low
+"frozenset({'Glucose_bin=Low', 'Outcome=0'})",frozenset({'Pregnancies_bin=Low'}),0.12109375,0.4115044247787611,1.2345132743362834,93,"Glucose_bin=Low, Outcome=0",Pregnancies_bin=Low
+frozenset({'Outcome=1'}),frozenset({'BMI_bin=Med'}),0.14322916666666666,0.41044776119402987,1.2313432835820897,110,Outcome=1,BMI_bin=Med
+frozenset({'Glucose_bin=Low'}),"frozenset({'BloodPressure_bin=Low', 'Outcome=0'})",0.13671875,0.41015625,1.6755319148936172,105,Glucose_bin=Low,"BloodPressure_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Low'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.13671875,0.41015625,1.3938053097345133,105,BloodPressure_bin=Low,"Glucose_bin=Low, Outcome=0"
+frozenset({'Insulin_bin=Med'}),frozenset({'Age_bin=Low'}),0.13671875,0.41015625,1.23046875,105,Insulin_bin=Med,Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'Insulin_bin=Med'}),0.13671875,0.41015625,1.23046875,105,Age_bin=Low,Insulin_bin=Med
+frozenset({'BMI_bin=High'}),frozenset({'Glucose_bin=High'}),0.13671875,0.41015625,1.23046875,105,BMI_bin=High,Glucose_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'BMI_bin=High'}),0.13671875,0.41015625,1.23046875,105,Glucose_bin=High,BMI_bin=High
+frozenset({'Outcome=1'}),frozenset({'BloodPressure_bin=High'}),0.14192708333333334,0.4067164179104478,1.2201492537313436,109,Outcome=1,BloodPressure_bin=High
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Pregnancies_bin=Low'}),0.13541666666666666,0.40625,1.21875,104,BloodPressure_bin=Low,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'BloodPressure_bin=Low'}),0.13541666666666666,0.40625,1.21875,104,Pregnancies_bin=Low,BloodPressure_bin=Low
+frozenset({'BMI_bin=Low'}),"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",0.13411458333333334,0.40234375000000006,1.6010362694300522,103,BMI_bin=Low,"Outcome=0, SkinThickness_bin=Med"
+frozenset({'SkinThickness_bin=Med'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.13411458333333334,0.40234375000000006,1.4045454545454548,103,SkinThickness_bin=Med,"BMI_bin=Low, Outcome=0"
+frozenset({'Insulin_bin=Low'}),frozenset({'Pregnancies_bin=High'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,Insulin_bin=Low,Pregnancies_bin=High
+frozenset({'Pregnancies_bin=High'}),frozenset({'Insulin_bin=Low'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,Pregnancies_bin=High,Insulin_bin=Low
+frozenset({'Pregnancies_bin=Med'}),frozenset({'Age_bin=Low'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,Pregnancies_bin=Med,Age_bin=Low
+frozenset({'Age_bin=Low'}),frozenset({'Pregnancies_bin=Med'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,Age_bin=Low,Pregnancies_bin=Med
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Pregnancies_bin=Med'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,BloodPressure_bin=Low,Pregnancies_bin=Med
+frozenset({'Pregnancies_bin=Med'}),frozenset({'BloodPressure_bin=Low'}),0.13411458333333334,0.40234375000000006,1.2070312500000002,103,Pregnancies_bin=Med,BloodPressure_bin=Low
+frozenset({'Pregnancies_bin=High'}),frozenset({'SkinThickness_bin=Low'}),0.1328125,0.3984375,1.1953125,102,Pregnancies_bin=High,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'Pregnancies_bin=High'}),0.1328125,0.3984375,1.1953125,102,SkinThickness_bin=Low,Pregnancies_bin=High
+frozenset({'SkinThickness_bin=High'}),frozenset({'Glucose_bin=High'}),0.1328125,0.3984375,1.1953125,102,SkinThickness_bin=High,Glucose_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.1328125,0.3984375,1.1953125,102,Glucose_bin=High,SkinThickness_bin=High
+frozenset({'Outcome=0'}),frozenset({'Insulin_bin=Med'}),0.2591145833333333,0.398,1.1940000000000002,199,Outcome=0,Insulin_bin=Med
+frozenset({'Glucose_bin=Low'}),frozenset({'Pregnancies_bin=Low'}),0.13151041666666666,0.39453125,1.18359375,101,Glucose_bin=Low,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'Glucose_bin=Low'}),0.13151041666666666,0.39453125,1.18359375,101,Pregnancies_bin=Low,Glucose_bin=Low
+frozenset({'Pregnancies_bin=Med'}),frozenset({'BMI_bin=Med'}),0.13151041666666666,0.39453125,1.18359375,101,Pregnancies_bin=Med,BMI_bin=Med
+frozenset({'BMI_bin=Med'}),frozenset({'Pregnancies_bin=Med'}),0.13151041666666666,0.39453125,1.18359375,101,BMI_bin=Med,Pregnancies_bin=Med
+frozenset({'Pregnancies_bin=Low'}),frozenset({'SkinThickness_bin=Med'}),0.13020833333333334,0.39062500000000006,1.1718750000000002,100,Pregnancies_bin=Low,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Pregnancies_bin=Low'}),0.13020833333333334,0.39062500000000006,1.1718750000000002,100,SkinThickness_bin=Med,Pregnancies_bin=Low
+frozenset({'BMI_bin=Low'}),"frozenset({'Outcome=0', 'SkinThickness_bin=Low'})",0.12890625,0.38671875,1.8,99,BMI_bin=Low,"Outcome=0, SkinThickness_bin=Low"
+frozenset({'Glucose_bin=Low'}),"frozenset({'Outcome=0', 'SkinThickness_bin=Med'})",0.12890625,0.38671875,1.5388601036269431,99,Glucose_bin=Low,"Outcome=0, SkinThickness_bin=Med"
+frozenset({'SkinThickness_bin=Low'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.12890625,0.38671875,1.35,99,SkinThickness_bin=Low,"BMI_bin=Low, Outcome=0"
+frozenset({'SkinThickness_bin=Med'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.12890625,0.38671875,1.3141592920353984,99,SkinThickness_bin=Med,"Glucose_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Low'}),frozenset({'SkinThickness_bin=Med'}),0.12890625,0.38671875,1.16015625,99,BloodPressure_bin=Low,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'BloodPressure_bin=Low'}),0.12890625,0.38671875,1.16015625,99,SkinThickness_bin=Med,BloodPressure_bin=Low
+frozenset({'Pregnancies_bin=Med'}),frozenset({'SkinThickness_bin=Med'}),0.12890625,0.38671875,1.16015625,99,Pregnancies_bin=Med,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Pregnancies_bin=Med'}),0.12890625,0.38671875,1.16015625,99,SkinThickness_bin=Med,Pregnancies_bin=Med
+frozenset({'SkinThickness_bin=High'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.12890625,0.38671875,1.16015625,99,SkinThickness_bin=High,DiabetesPedigreeFunction_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.12890625,0.38671875,1.16015625,99,DiabetesPedigreeFunction_bin=High,SkinThickness_bin=High
+frozenset({'Glucose_bin=Med'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.12890625,0.38671875,1.16015625,99,Glucose_bin=Med,DiabetesPedigreeFunction_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'Glucose_bin=Med'}),0.12890625,0.38671875,1.16015625,99,DiabetesPedigreeFunction_bin=Low,Glucose_bin=Med
+frozenset({'Glucose_bin=Med'}),frozenset({'Age_bin=Med'}),0.12890625,0.38671875,1.16015625,99,Glucose_bin=Med,Age_bin=Med
+frozenset({'Age_bin=Med'}),frozenset({'Glucose_bin=Med'}),0.12890625,0.38671875,1.16015625,99,Age_bin=Med,Glucose_bin=Med
+frozenset({'Glucose_bin=Low'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.12890625,0.38671875,1.16015625,99,Glucose_bin=Low,DiabetesPedigreeFunction_bin=Med
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'Glucose_bin=Low'}),0.12890625,0.38671875,1.16015625,99,DiabetesPedigreeFunction_bin=Med,Glucose_bin=Low
+frozenset({'BMI_bin=Med'}),frozenset({'SkinThickness_bin=Med'}),0.12890625,0.38671875,1.16015625,99,BMI_bin=Med,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'BMI_bin=Med'}),0.12890625,0.38671875,1.16015625,99,SkinThickness_bin=Med,BMI_bin=Med
+frozenset({'BMI_bin=High'}),frozenset({'Pregnancies_bin=Low'}),0.12890625,0.38671875,1.16015625,99,BMI_bin=High,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'BMI_bin=High'}),0.12890625,0.38671875,1.16015625,99,Pregnancies_bin=Low,BMI_bin=High
+frozenset({'Glucose_bin=High'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.12890625,0.38671875,1.16015625,99,Glucose_bin=High,DiabetesPedigreeFunction_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'Glucose_bin=High'}),0.12890625,0.38671875,1.16015625,99,DiabetesPedigreeFunction_bin=High,Glucose_bin=High
+frozenset({'Outcome=0'}),frozenset({'SkinThickness_bin=Med'}),0.2513020833333333,0.386,1.1580000000000001,193,Outcome=0,SkinThickness_bin=Med
+frozenset({'BMI_bin=High'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,BMI_bin=High,DiabetesPedigreeFunction_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=High'}),frozenset({'BMI_bin=High'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,DiabetesPedigreeFunction_bin=High,BMI_bin=High
+frozenset({'SkinThickness_bin=High'}),frozenset({'Pregnancies_bin=High'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,SkinThickness_bin=High,Pregnancies_bin=High
+frozenset({'Pregnancies_bin=High'}),frozenset({'SkinThickness_bin=High'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,Pregnancies_bin=High,SkinThickness_bin=High
+frozenset({'Age_bin=Med'}),frozenset({'BloodPressure_bin=Med'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,Age_bin=Med,BloodPressure_bin=Med
+frozenset({'BloodPressure_bin=Med'}),frozenset({'Age_bin=Med'}),0.12630208333333334,0.37890625000000006,1.1367187500000002,97,BloodPressure_bin=Med,Age_bin=Med
+frozenset({'Outcome=0'}),frozenset({'BloodPressure_bin=Low'}),0.24479166666666666,0.376,1.1280000000000001,188,Outcome=0,BloodPressure_bin=Low
+frozenset({'Insulin_bin=Med'}),frozenset({'SkinThickness_bin=Med'}),0.125,0.375,1.125,96,Insulin_bin=Med,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'Insulin_bin=Med'}),0.125,0.375,1.125,96,SkinThickness_bin=Med,Insulin_bin=Med
+frozenset({'Insulin_bin=Med'}),frozenset({'Pregnancies_bin=Low'}),0.125,0.375,1.125,96,Insulin_bin=Med,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'Insulin_bin=Med'}),0.125,0.375,1.125,96,Pregnancies_bin=Low,Insulin_bin=Med
+frozenset({'BloodPressure_bin=Low'}),frozenset({'SkinThickness_bin=Low'}),0.125,0.375,1.125,96,BloodPressure_bin=Low,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'BloodPressure_bin=Low'}),0.125,0.375,1.125,96,SkinThickness_bin=Low,BloodPressure_bin=Low
+frozenset({'BMI_bin=Med'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.125,0.375,1.125,96,BMI_bin=Med,DiabetesPedigreeFunction_bin=Med
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'BMI_bin=Med'}),0.125,0.375,1.125,96,DiabetesPedigreeFunction_bin=Med,BMI_bin=Med
+frozenset({'Age_bin=High'}),frozenset({'BMI_bin=Med'}),0.125,0.375,1.125,96,Age_bin=High,BMI_bin=Med
+frozenset({'BMI_bin=Med'}),frozenset({'Age_bin=High'}),0.125,0.375,1.125,96,BMI_bin=Med,Age_bin=High
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'SkinThickness_bin=Med'}),0.125,0.375,1.125,96,DiabetesPedigreeFunction_bin=Med,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.125,0.375,1.125,96,SkinThickness_bin=Med,DiabetesPedigreeFunction_bin=Med
+frozenset({'Age_bin=Med'}),frozenset({'Outcome=1'}),0.125,0.375,1.0746268656716418,96,Age_bin=Med,Outcome=1
+frozenset({'Outcome=0'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.2421875,0.372,1.116,186,Outcome=0,DiabetesPedigreeFunction_bin=Low
+frozenset({'Outcome=0'}),frozenset({'Pregnancies_bin=Low'}),0.2421875,0.372,1.116,186,Outcome=0,Pregnancies_bin=Low
+frozenset({'BMI_bin=Low'}),"frozenset({'Insulin_bin=Med', 'Outcome=0'})",0.12369791666666667,0.37109375000000006,1.4321608040201008,95,BMI_bin=Low,"Insulin_bin=Med, Outcome=0"
+frozenset({'Insulin_bin=Med'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.12369791666666667,0.37109375000000006,1.2954545454545456,95,Insulin_bin=Med,"BMI_bin=Low, Outcome=0"
+frozenset({'BloodPressure_bin=Med'}),frozenset({'BMI_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,BloodPressure_bin=Med,BMI_bin=Med
+frozenset({'BMI_bin=Med'}),frozenset({'BloodPressure_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,BMI_bin=Med,BloodPressure_bin=Med
+frozenset({'Pregnancies_bin=High'}),frozenset({'BloodPressure_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Pregnancies_bin=High,BloodPressure_bin=Med
+frozenset({'BloodPressure_bin=Med'}),frozenset({'Pregnancies_bin=High'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,BloodPressure_bin=Med,Pregnancies_bin=High
+frozenset({'Glucose_bin=Med'}),frozenset({'SkinThickness_bin=Low'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Glucose_bin=Med,SkinThickness_bin=Low
+frozenset({'SkinThickness_bin=Low'}),frozenset({'Glucose_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,SkinThickness_bin=Low,Glucose_bin=Med
+frozenset({'Insulin_bin=Med'}),frozenset({'BloodPressure_bin=Low'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Insulin_bin=Med,BloodPressure_bin=Low
+frozenset({'BloodPressure_bin=Low'}),frozenset({'Insulin_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,BloodPressure_bin=Low,Insulin_bin=Med
+frozenset({'Glucose_bin=Med'}),frozenset({'Insulin_bin=High'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Glucose_bin=Med,Insulin_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'Glucose_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Insulin_bin=High,Glucose_bin=Med
+frozenset({'Insulin_bin=Med'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Insulin_bin=Med,DiabetesPedigreeFunction_bin=Med
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'Insulin_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,DiabetesPedigreeFunction_bin=Med,Insulin_bin=Med
+frozenset({'BMI_bin=High'}),frozenset({'Age_bin=Med'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,BMI_bin=High,Age_bin=Med
+frozenset({'Age_bin=Med'}),frozenset({'BMI_bin=High'}),0.12369791666666667,0.37109375000000006,1.1132812500000002,95,Age_bin=Med,BMI_bin=High
+frozenset({'Insulin_bin=Low'}),frozenset({'Outcome=1'}),0.12369791666666667,0.37109375000000006,1.0634328358208958,95,Insulin_bin=Low,Outcome=1
+frozenset({'Glucose_bin=High'}),frozenset({'Outcome=0'}),0.12369791666666667,0.37109375000000006,0.5700000000000001,95,Glucose_bin=High,Outcome=0
+frozenset({'Outcome=0'}),frozenset({'Pregnancies_bin=Med'}),0.24088541666666666,0.37,1.11,185,Outcome=0,Pregnancies_bin=Med
+frozenset({'SkinThickness_bin=Low'}),"frozenset({'Insulin_bin=Low', 'Outcome=0'})",0.12239583333333333,0.3671875,1.7515527950310559,94,SkinThickness_bin=Low,"Insulin_bin=Low, Outcome=0"
+frozenset({'Insulin_bin=Low'}),"frozenset({'SkinThickness_bin=Low', 'Outcome=0'})",0.12239583333333333,0.3671875,1.709090909090909,94,Insulin_bin=Low,"Outcome=0, SkinThickness_bin=Low"
+frozenset({'BMI_bin=Low'}),frozenset({'Pregnancies_bin=Low'}),0.12239583333333333,0.3671875,1.1015625,94,BMI_bin=Low,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'BMI_bin=Low'}),0.12239583333333333,0.3671875,1.1015625,94,Pregnancies_bin=Low,BMI_bin=Low
+frozenset({'Glucose_bin=High'}),frozenset({'BMI_bin=Med'}),0.12239583333333333,0.3671875,1.1015625,94,Glucose_bin=High,BMI_bin=Med
+frozenset({'BMI_bin=Med'}),frozenset({'Glucose_bin=High'}),0.12239583333333333,0.3671875,1.1015625,94,BMI_bin=Med,Glucose_bin=High
+frozenset({'Age_bin=High'}),frozenset({'DiabetesPedigreeFunction_bin=Low'}),0.12239583333333333,0.3671875,1.1015625,94,Age_bin=High,DiabetesPedigreeFunction_bin=Low
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),frozenset({'Age_bin=High'}),0.12239583333333333,0.3671875,1.1015625,94,DiabetesPedigreeFunction_bin=Low,Age_bin=High
+frozenset({'BloodPressure_bin=Med'}),frozenset({'SkinThickness_bin=Med'}),0.12239583333333333,0.3671875,1.1015625,94,BloodPressure_bin=Med,SkinThickness_bin=Med
+frozenset({'SkinThickness_bin=Med'}),frozenset({'BloodPressure_bin=Med'}),0.12239583333333333,0.3671875,1.1015625,94,SkinThickness_bin=Med,BloodPressure_bin=Med
+frozenset({'Age_bin=High'}),frozenset({'BMI_bin=High'}),0.12239583333333333,0.3671875,1.1015625,94,Age_bin=High,BMI_bin=High
+frozenset({'BMI_bin=High'}),frozenset({'Age_bin=High'}),0.12239583333333333,0.3671875,1.1015625,94,BMI_bin=High,Age_bin=High
+frozenset({'Age_bin=Med'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.12239583333333333,0.3671875,1.1015625,94,Age_bin=Med,DiabetesPedigreeFunction_bin=Med
+frozenset({'DiabetesPedigreeFunction_bin=Med'}),frozenset({'Age_bin=Med'}),0.12239583333333333,0.3671875,1.1015625,94,DiabetesPedigreeFunction_bin=Med,Age_bin=Med
+frozenset({'Glucose_bin=Low'}),"frozenset({'Outcome=0', 'Pregnancies_bin=Low'})",0.12109375,0.36328125,1.5,93,Glucose_bin=Low,"Outcome=0, Pregnancies_bin=Low"
+frozenset({'BMI_bin=Low'}),"frozenset({'Outcome=0', 'DiabetesPedigreeFunction_bin=Low'})",0.12109375,0.36328125,1.5,93,BMI_bin=Low,"DiabetesPedigreeFunction_bin=Low, Outcome=0"
+frozenset({'Age_bin=Low'}),"frozenset({'Insulin_bin=Med', 'Outcome=0'})",0.12109375,0.36328125,1.4020100502512565,93,Age_bin=Low,"Insulin_bin=Med, Outcome=0"
+frozenset({'Insulin_bin=Med'}),"frozenset({'Outcome=0', 'Age_bin=Low'})",0.12109375,0.36328125,1.3098591549295775,93,Insulin_bin=Med,"Age_bin=Low, Outcome=0"
+frozenset({'DiabetesPedigreeFunction_bin=Low'}),"frozenset({'BMI_bin=Low', 'Outcome=0'})",0.12109375,0.36328125,1.2681818181818183,93,DiabetesPedigreeFunction_bin=Low,"BMI_bin=Low, Outcome=0"
+frozenset({'Pregnancies_bin=Low'}),"frozenset({'Glucose_bin=Low', 'Outcome=0'})",0.12109375,0.36328125,1.2345132743362832,93,Pregnancies_bin=Low,"Glucose_bin=Low, Outcome=0"
+frozenset({'Age_bin=Med'}),frozenset({'Insulin_bin=High'}),0.12109375,0.36328125,1.08984375,93,Age_bin=Med,Insulin_bin=High
+frozenset({'Insulin_bin=High'}),frozenset({'Age_bin=Med'}),0.12109375,0.36328125,1.08984375,93,Insulin_bin=High,Age_bin=Med
+frozenset({'Insulin_bin=High'}),frozenset({'Pregnancies_bin=Low'}),0.12109375,0.36328125,1.08984375,93,Insulin_bin=High,Pregnancies_bin=Low
+frozenset({'Pregnancies_bin=Low'}),frozenset({'Insulin_bin=High'}),0.12109375,0.36328125,1.08984375,93,Pregnancies_bin=Low,Insulin_bin=High
+frozenset({'Insulin_bin=Low'}),frozenset({'BMI_bin=Low'}),0.12109375,0.36328125,1.08984375,93,Insulin_bin=Low,BMI_bin=Low
+frozenset({'BMI_bin=Low'}),frozenset({'Insulin_bin=Low'}),0.12109375,0.36328125,1.08984375,93,BMI_bin=Low,Insulin_bin=Low
+frozenset({'Outcome=1'}),frozenset({'Age_bin=Med'}),0.125,0.35820895522388063,1.074626865671642,96,Outcome=1,Age_bin=Med
+frozenset({'Outcome=0'}),frozenset({'Glucose_bin=Med'}),0.23307291666666666,0.358,1.074,179,Outcome=0,Glucose_bin=Med
+frozenset({'Outcome=1'}),frozenset({'Insulin_bin=Low'}),0.12369791666666667,0.35447761194029853,1.0634328358208958,95,Outcome=1,Insulin_bin=Low
+frozenset({'Outcome=0'}),frozenset({'DiabetesPedigreeFunction_bin=Med'}),0.22916666666666666,0.352,1.056,176,Outcome=0,DiabetesPedigreeFunction_bin=Med
+frozenset({'Outcome=0'}),frozenset({'BloodPressure_bin=Med'}),0.21484375,0.33,0.9900000000000001,165,Outcome=0,BloodPressure_bin=Med
+frozenset({'Outcome=0'}),frozenset({'SkinThickness_bin=Low'}),0.21484375,0.33,0.9900000000000001,165,Outcome=0,SkinThickness_bin=Low
+frozenset({'Outcome=0'}),frozenset({'Insulin_bin=Low'}),0.20963541666666666,0.322,0.9660000000000001,161,Outcome=0,Insulin_bin=Low
+frozenset({'Outcome=0'}),frozenset({'Age_bin=Med'}),0.20833333333333334,0.32,0.9600000000000001,160,Outcome=0,Age_bin=Med
+frozenset({'Outcome=0'}),frozenset({'BloodPressure_bin=High'}),0.19140625,0.29400000000000004,0.8820000000000001,147,Outcome=0,BloodPressure_bin=High
+frozenset({'Outcome=0'}),frozenset({'BMI_bin=Med'}),0.19010416666666666,0.292,0.876,146,Outcome=0,BMI_bin=Med
+frozenset({'Outcome=0'}),frozenset({'SkinThickness_bin=High'}),0.18489583333333334,0.28400000000000003,0.8520000000000001,142,Outcome=0,SkinThickness_bin=High
+frozenset({'Outcome=0'}),frozenset({'Insulin_bin=High'}),0.18229166666666666,0.28,0.8400000000000001,140,Outcome=0,Insulin_bin=High
+frozenset({'Outcome=0'}),frozenset({'DiabetesPedigreeFunction_bin=High'}),0.1796875,0.276,0.8280000000000001,138,Outcome=0,DiabetesPedigreeFunction_bin=High
+frozenset({'Outcome=0'}),frozenset({'BMI_bin=High'}),0.17447916666666666,0.268,0.804,134,Outcome=0,BMI_bin=High
+frozenset({'Outcome=0'}),frozenset({'Pregnancies_bin=High'}),0.16796875,0.258,0.774,129,Outcome=0,Pregnancies_bin=High
+frozenset({'Outcome=0'}),frozenset({'Age_bin=High'}),0.16536458333333334,0.254,0.762,127,Outcome=0,Age_bin=High
+frozenset({'Outcome=0'}),"frozenset({'Insulin_bin=Med', 'Glucose_bin=Low'})",0.16276041666666666,0.25,1.4222222222222223,125,Outcome=0,"Glucose_bin=Low, Insulin_bin=Med"
+frozenset({'Outcome=0'}),"frozenset({'Pregnancies_bin=Low', 'Age_bin=Low'})",0.16145833333333334,0.24800000000000003,1.2956734693877552,124,Outcome=0,"Age_bin=Low, Pregnancies_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'BloodPressure_bin=Low', 'Age_bin=Low'})",0.15494791666666666,0.238,1.334189781021898,119,Outcome=0,"Age_bin=Low, BloodPressure_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Glucose_bin=Low', 'Age_bin=Low'})",0.1484375,0.228,1.4839322033898306,114,Outcome=0,"Age_bin=Low, Glucose_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'BloodPressure_bin=Low', 'BMI_bin=Low'})",0.14713541666666666,0.226,1.3885440000000002,113,Outcome=0,"BMI_bin=Low, BloodPressure_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Age_bin=Low', 'SkinThickness_bin=Med'})",0.14583333333333334,0.22400000000000003,1.4456470588235297,112,Outcome=0,"Age_bin=Low, SkinThickness_bin=Med"
+frozenset({'Outcome=0'}),"frozenset({'BMI_bin=Low', 'Age_bin=Low'})",0.14192708333333334,0.21800000000000003,1.4948571428571429,109,Outcome=0,"Age_bin=Low, BMI_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'BMI_bin=Low', 'Glucose_bin=Low'})",0.13932291666666666,0.214,1.5078165137614679,107,Outcome=0,"BMI_bin=Low, Glucose_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Glucose_bin=Low', 'BloodPressure_bin=Low'})",0.13671875,0.21000000000000002,1.4147368421052633,105,Outcome=0,"BloodPressure_bin=Low, Glucose_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'BMI_bin=Low', 'SkinThickness_bin=Med'})",0.13411458333333334,0.20600000000000002,1.3757217391304348,103,Outcome=0,"BMI_bin=Low, SkinThickness_bin=Med"
+frozenset({'Outcome=0'}),"frozenset({'Glucose_bin=Low', 'SkinThickness_bin=Med'})",0.12890625,0.198,1.4345660377358491,99,Outcome=0,"Glucose_bin=Low, SkinThickness_bin=Med"
+frozenset({'Outcome=0'}),"frozenset({'BMI_bin=Low', 'SkinThickness_bin=Low'})",0.12890625,0.198,1.2996923076923077,99,Outcome=0,"BMI_bin=Low, SkinThickness_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Insulin_bin=Med', 'BMI_bin=Low'})",0.12369791666666667,0.19000000000000003,1.3637383177570097,95,Outcome=0,"BMI_bin=Low, Insulin_bin=Med"
+frozenset({'Outcome=0'}),frozenset({'Glucose_bin=High'}),0.12369791666666667,0.19000000000000003,0.5700000000000002,95,Outcome=0,Glucose_bin=High
+frozenset({'Outcome=0'}),"frozenset({'Insulin_bin=Low', 'SkinThickness_bin=Low'})",0.12239583333333333,0.188,0.9196433121019107,94,Outcome=0,"Insulin_bin=Low, SkinThickness_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Glucose_bin=Low', 'Pregnancies_bin=Low'})",0.12109375,0.186,1.4143366336633665,93,Outcome=0,"Glucose_bin=Low, Pregnancies_bin=Low"
+frozenset({'Outcome=0'}),"frozenset({'Insulin_bin=Med', 'Age_bin=Low'})",0.12109375,0.186,1.3604571428571428,93,Outcome=0,"Age_bin=Low, Insulin_bin=Med"
+frozenset({'Outcome=0'}),"frozenset({'BMI_bin=Low', 'DiabetesPedigreeFunction_bin=Low'})",0.12109375,0.186,1.3350280373831775,93,Outcome=0,"BMI_bin=Low, DiabetesPedigreeFunction_bin=Low"

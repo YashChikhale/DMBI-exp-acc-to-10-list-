@@ -1,0 +1,87 @@
+itemset,support_count,support,length,readable
+"frozenset({'Species=Iris-setosa', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",50,0.3333333333333333,3,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",50,0.3333333333333333,2,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low"
+"frozenset({'Species=Iris-setosa', 'PetalLengthCm_bin=Low'})",50,0.3333333333333333,2,"PetalLengthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'PetalWidthCm_bin=Low'})",50,0.3333333333333333,2,"PetalWidthCm_bin=Low, Species=Iris-setosa"
+frozenset({'PetalWidthCm_bin=Med'}),50,0.3333333333333333,1,PetalWidthCm_bin=Med
+frozenset({'PetalLengthCm_bin=High'}),50,0.3333333333333333,1,PetalLengthCm_bin=High
+frozenset({'SepalWidthCm_bin=Med'}),50,0.3333333333333333,1,SepalWidthCm_bin=Med
+frozenset({'Species=Iris-versicolor'}),50,0.3333333333333333,1,Species=Iris-versicolor
+frozenset({'Species=Iris-setosa'}),50,0.3333333333333333,1,Species=Iris-setosa
+frozenset({'PetalLengthCm_bin=Med'}),50,0.3333333333333333,1,PetalLengthCm_bin=Med
+frozenset({'SepalWidthCm_bin=High'}),50,0.3333333333333333,1,SepalWidthCm_bin=High
+frozenset({'SepalLengthCm_bin=Low'}),50,0.3333333333333333,1,SepalLengthCm_bin=Low
+frozenset({'PetalLengthCm_bin=Low'}),50,0.3333333333333333,1,PetalLengthCm_bin=Low
+frozenset({'PetalWidthCm_bin=Low'}),50,0.3333333333333333,1,PetalWidthCm_bin=Low
+frozenset({'Species=Iris-virginica'}),50,0.3333333333333333,1,Species=Iris-virginica
+frozenset({'PetalWidthCm_bin=High'}),50,0.3333333333333333,1,PetalWidthCm_bin=High
+frozenset({'SepalLengthCm_bin=Med'}),50,0.3333333333333333,1,SepalLengthCm_bin=Med
+frozenset({'SepalWidthCm_bin=Low'}),50,0.3333333333333333,1,SepalWidthCm_bin=Low
+frozenset({'SepalLengthCm_bin=High'}),50,0.3333333333333333,1,SepalLengthCm_bin=High
+"frozenset({'PetalWidthCm_bin=High', 'Species=Iris-virginica'})",47,0.31333333333333335,2,"PetalWidthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=Med', 'Species=Iris-versicolor'})",47,0.31333333333333335,2,"PetalWidthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalLengthCm_bin=High', 'Species=Iris-virginica'})",47,0.31333333333333335,2,"PetalLengthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalLengthCm_bin=Med', 'Species=Iris-versicolor'})",47,0.31333333333333335,2,"PetalLengthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'Species=Iris-versicolor'})",45,0.3,3,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med'})",45,0.3,2,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med"
+"frozenset({'PetalWidthCm_bin=High', 'PetalLengthCm_bin=High'})",45,0.3,2,"PetalLengthCm_bin=High, PetalWidthCm_bin=High"
+"frozenset({'Species=Iris-setosa', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",44,0.29333333333333333,4,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",44,0.29333333333333333,3,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalLengthCm_bin=Low"
+"frozenset({'PetalLengthCm_bin=High', 'PetalWidthCm_bin=High', 'Species=Iris-virginica'})",44,0.29333333333333333,3,"PetalLengthCm_bin=High, PetalWidthCm_bin=High, Species=Iris-virginica"
+"frozenset({'Species=Iris-setosa', 'SepalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",44,0.29333333333333333,3,"PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low'})",44,0.29333333333333333,3,"PetalLengthCm_bin=Low, SepalLengthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'SepalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",44,0.29333333333333333,2,"PetalWidthCm_bin=Low, SepalLengthCm_bin=Low"
+"frozenset({'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low'})",44,0.29333333333333333,2,"PetalLengthCm_bin=Low, SepalLengthCm_bin=Low"
+"frozenset({'Species=Iris-setosa', 'SepalLengthCm_bin=Low'})",44,0.29333333333333333,2,"SepalLengthCm_bin=Low, Species=Iris-setosa"
+"frozenset({'PetalLengthCm_bin=High', 'SepalLengthCm_bin=High'})",39,0.26,2,"PetalLengthCm_bin=High, SepalLengthCm_bin=High"
+"frozenset({'PetalWidthCm_bin=High', 'PetalLengthCm_bin=High', 'SepalLengthCm_bin=High'})",37,0.24666666666666667,3,"PetalLengthCm_bin=High, PetalWidthCm_bin=High, SepalLengthCm_bin=High"
+"frozenset({'PetalLengthCm_bin=High', 'SepalLengthCm_bin=High', 'Species=Iris-virginica'})",37,0.24666666666666667,3,"PetalLengthCm_bin=High, SepalLengthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=High', 'SepalLengthCm_bin=High'})",37,0.24666666666666667,2,"PetalWidthCm_bin=High, SepalLengthCm_bin=High"
+"frozenset({'SepalLengthCm_bin=High', 'Species=Iris-virginica'})",37,0.24666666666666667,2,"SepalLengthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=High', 'PetalLengthCm_bin=High', 'SepalLengthCm_bin=High', 'Species=Iris-virginica'})",36,0.24,4,"PetalLengthCm_bin=High, PetalWidthCm_bin=High, SepalLengthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=High', 'SepalLengthCm_bin=High', 'Species=Iris-virginica'})",36,0.24,3,"PetalWidthCm_bin=High, SepalLengthCm_bin=High, Species=Iris-virginica"
+"frozenset({'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med'})",33,0.22,2,"PetalLengthCm_bin=Med, SepalLengthCm_bin=Med"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",32,0.21333333333333335,4,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'PetalWidthCm_bin=Low'})",32,0.21333333333333335,3,"PetalWidthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'PetalLengthCm_bin=Low'})",32,0.21333333333333335,3,"PetalLengthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'SepalWidthCm_bin=High', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",32,0.21333333333333335,3,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalWidthCm_bin=Low'})",32,0.21333333333333335,2,"PetalWidthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalLengthCm_bin=Med'})",32,0.21333333333333335,2,"PetalWidthCm_bin=Med, SepalLengthCm_bin=Med"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High'})",32,0.21333333333333335,2,"SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'SepalLengthCm_bin=Med', 'Species=Iris-versicolor'})",32,0.21333333333333335,2,"SepalLengthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'SepalWidthCm_bin=High', 'PetalWidthCm_bin=Low'})",32,0.21333333333333335,2,"PetalWidthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'SepalWidthCm_bin=High', 'PetalLengthCm_bin=Low'})",32,0.21333333333333335,2,"PetalLengthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med', 'Species=Iris-versicolor'})",31,0.20666666666666667,3,"PetalLengthCm_bin=Med, SepalLengthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalLengthCm_bin=Med', 'Species=Iris-versicolor'})",30,0.2,3,"PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med', 'Species=Iris-versicolor'})",29,0.19333333333333333,4,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",29,0.19333333333333333,3,"PetalWidthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalLengthCm_bin=Med', 'PetalLengthCm_bin=Med'})",29,0.19333333333333333,3,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalLengthCm_bin=Med"
+"frozenset({'PetalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",29,0.19333333333333333,2,"PetalLengthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",29,0.19333333333333333,2,"SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",27,0.18,4,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",27,0.18,3,"PetalLengthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",27,0.18,3,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",27,0.18,2,"SepalLengthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",26,0.17333333333333334,5,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",26,0.17333333333333334,4,"PetalLengthCm_bin=Low, PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low'})",26,0.17333333333333334,4,"PetalLengthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",26,0.17333333333333334,4,"PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'Species=Iris-setosa', 'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low'})",26,0.17333333333333334,3,"SepalLengthCm_bin=Low, SepalWidthCm_bin=High, Species=Iris-setosa"
+"frozenset({'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalLengthCm_bin=Low'})",26,0.17333333333333334,3,"PetalLengthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low', 'PetalWidthCm_bin=Low'})",26,0.17333333333333334,3,"PetalWidthCm_bin=Low, SepalLengthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'SepalWidthCm_bin=High', 'SepalLengthCm_bin=Low'})",26,0.17333333333333334,2,"SepalLengthCm_bin=Low, SepalWidthCm_bin=High"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",21,0.14,3,"PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'SepalWidthCm_bin=Med', 'SepalLengthCm_bin=High'})",21,0.14,2,"SepalLengthCm_bin=High, SepalWidthCm_bin=Med"
+"frozenset({'PetalWidthCm_bin=Med', 'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",19,0.12666666666666668,4,"PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",19,0.12666666666666668,3,"SepalLengthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'SepalLengthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",19,0.12666666666666668,3,"PetalLengthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'PetalLengthCm_bin=High', 'SepalWidthCm_bin=Low'})",19,0.12666666666666668,2,"PetalLengthCm_bin=High, SepalWidthCm_bin=Low"
+"frozenset({'SepalWidthCm_bin=Low', 'Species=Iris-virginica'})",19,0.12666666666666668,2,"SepalWidthCm_bin=Low, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=High', 'SepalWidthCm_bin=Med'})",19,0.12666666666666668,2,"PetalWidthCm_bin=High, SepalWidthCm_bin=Med"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",18,0.12,5,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low', 'Species=Iris-versicolor'})",18,0.12,4,"PetalLengthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low, Species=Iris-versicolor"
+"frozenset({'PetalWidthCm_bin=Med', 'PetalLengthCm_bin=Med', 'SepalLengthCm_bin=Med', 'SepalWidthCm_bin=Low'})",18,0.12,4,"PetalLengthCm_bin=Med, PetalWidthCm_bin=Med, SepalLengthCm_bin=Med, SepalWidthCm_bin=Low"
+"frozenset({'PetalWidthCm_bin=High', 'SepalWidthCm_bin=Med', 'Species=Iris-virginica'})",18,0.12,3,"PetalWidthCm_bin=High, SepalWidthCm_bin=Med, Species=Iris-virginica"
+"frozenset({'PetalWidthCm_bin=High', 'PetalLengthCm_bin=High', 'SepalWidthCm_bin=Med'})",18,0.12,3,"PetalLengthCm_bin=High, PetalWidthCm_bin=High, SepalWidthCm_bin=Med"
+"frozenset({'PetalLengthCm_bin=High', 'SepalWidthCm_bin=Med'})",18,0.12,2,"PetalLengthCm_bin=High, SepalWidthCm_bin=Med"
+"frozenset({'SepalWidthCm_bin=Med', 'Species=Iris-virginica'})",18,0.12,2,"SepalWidthCm_bin=Med, Species=Iris-virginica"
